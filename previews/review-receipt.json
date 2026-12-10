@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.14000000059604645,
+      0.060443125665187836,
+      0.3827100098133087
+    ],
+    "bounds_min": [
+      -0.14000000059604645,
+      1.8750000890577212e-05,
+      -0.15512999892234802
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.8598644137382507,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.030230937525629997,
+      0.11379000544548035
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 19,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.8598644137382507,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 14280,
+    "vertex_count": 7242,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 225728,
+    "path": "\\\\?\\C:\\github\\eco-intent\\chelodina-longicollis\\dist\\chelodina-longicollis.10d",
+    "sha256": "dfbc1e0a0373e663447b21908be796d60808368c98d4d75949d91cf550a8b5c8"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 122315,
+      "camera_distance_applied": 0.8598644137382507,
+      "camera_distance_requested": 0.8598644137382507,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.030230937525629997,
+        0.11379000544548035
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "7624b606dbeffd47094ee4ba633e0b45c9db4ec2a18fceddf29a3c34ee56a4af",
+      "width": 2048
+    },
+    {
+      "bytes": 118826,
+      "camera_distance_applied": 0.8598644137382507,
+      "camera_distance_requested": 0.8598644137382507,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.030230937525629997,
+        0.11379000544548035
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "c68ee4b062f2bb545616f296537da0867cfbf0bdb37a62245a0fbcdf439d2d11",
+      "width": 2048
+    },
+    {
+      "bytes": 109610,
+      "camera_distance_applied": 0.8598644137382507,
+      "camera_distance_requested": 0.8598644137382507,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.030230937525629997,
+        0.11379000544548035
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "de2820a027a325393d5bc5a94d6ecf3638e3a870548b11d9a87800d1f577e576",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-24",
+  "slug": "chelodina-longicollis",
+  "inspected_by_generator": false
+}

@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/chelodina-longicollis> a eco:HerpetofaunaSpecimen ;
+    dct:title "Eastern long-necked turtle" ;
+    dwc:scientificName "Chelodina longicollis" ;
+    dwc:vernacularName "Eastern long-necked turtle" ;
+    dwc:order "Testudines" ;
+    dwc:family "Chelidae" ;
+    eco:bodyPlan "longneck" ;
+    eco:bodyLengthM "0.25"^^xsd:decimal ;
+    eco:adultMassKg "1.0"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:buoyancySpecificGravity "0.96"^^xsd:decimal ;
+    eco:safeDistanceM "8.0"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chelodina-longicollis#socket_ground_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chelodina-longicollis#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chelodina-longicollis#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/chelodina-longicollis#socket_inspect> .
